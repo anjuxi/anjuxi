@@ -3,8 +3,8 @@
 
 [![CSDN](https://img.shields.io/badge/CSDN-谙弆悕博士-C3212D?style=flat-square)](https://blog.csdn.net/qq_67069922)
 [![GitHub](https://img.shields.io/badge/-谙弆悕博士-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/anjuxi)
-[![PyPI](https://img.shields.io/badge/PyPI-AilanAnjuxi-3775A9?style=flat-square&logo=pypi&logoColor=white)](https://pypi.org/user/anjuxi/)
-[![Gitee](https://img.shields.io/badge/Gitee-谙弆悕-C71D23?style=flat-square&logo=gitee&logoColor=white)](https://gitee.com/anjuxi)
+[![PyPI](https://img.shields.io/badge/PyPI-AilanAnjuxi-6E6E6E?style=flat-square&labelColor=3775A9&logo=pypi&logoColor=white)](https://pypi.org/user/anjuxi/)
+[![Gitee](https://img.shields.io/badge/Gitee-谙弆悕-6E6E6E?style=flat-square&labelColor=E67E22&logo=gitee&logoColor=white)](https://gitee.com/anjuxi)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-谙弆悕-6E6E6E?style=flat-square&labelColor=0A66C2&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/弆悕-谙-9b0106354?utm_source=share_via&utm_content=profile&utm_medium=member_android)
 [![Email](https://img.shields.io/badge/-Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:anjuxi.TW@outlook.com)
 [![SIP](https://img.shields.io/badge/-SIP%E7%94%B5%E8%AF%9D-4A90D9?style=flat-square&logo=phone&logoColor=white)](sip:anjuxi@sip.linphone.org)
