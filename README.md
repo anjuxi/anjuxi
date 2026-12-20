@@ -3,9 +3,9 @@
 
 [![CSDN](https://img.shields.io/badge/CSDN-谙弆悕博士-C3212D?style=flat-square)](https://blog.csdn.net/qq_67069922)
 [![GitHub](https://img.shields.io/badge/-谙弆悕博士-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/anjuxi)
-[![PyPI](https://img.shields.io/badge/PyPI-谙弆悕-3775A9?style=flat-square&logo=pypi&logoColor=white)](https://pypi.org/user/anjuxi/)
+[![PyPI](https://img.shields.io/badge/PyPI-AilanAnjuxi-3775A9?style=flat-square&logo=pypi&logoColor=white)](https://pypi.org/user/anjuxi/)
 [![Gitee](https://img.shields.io/badge/Gitee-谙弆悕-C71D23?style=flat-square&logo=gitee&logoColor=white)](https://gitee.com/anjuxi)
-[![LinkedIn](https://img.shields.io/badge/-谙弆悕-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/弆悕-谙-9b0106354?utm_source=share_via&utm_content=profile&utm_medium=member_android) 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-谙弆悕-6E6E6E?style=flat-square&labelColor=0A66C2&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/弆悕-谙-9b0106354?utm_source=share_via&utm_content=profile&utm_medium=member_android)
 [![Email](https://img.shields.io/badge/-Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:anjuxi.TW@outlook.com)
 [![SIP](https://img.shields.io/badge/-SIP%E7%94%B5%E8%AF%9D-4A90D9?style=flat-square&logo=phone&logoColor=white)](sip:anjuxi@sip.linphone.org)
 
@@ -13,11 +13,11 @@
 
 
 ## 🎓头衔：
-![NLG](https://img.shields.io/badge/NLG-%E5%B7%A5%E7%A8%8B%E5%B8%88-1E5AA8?style=for-the-badge)
-![LLM](https://img.shields.io/badge/LLM-%E5%B7%A5%E7%A8%8B%E5%B8%88-5B3FA8?style=for-the-badge)
-![PM](https://img.shields.io/badge/PM-%E5%B7%A5%E7%A8%8B%E5%B8%88-E67E22?style=for-the-badge)
-![Agent](https://img.shields.io/badge/Agent-%E5%BC%80%E5%8F%91%E5%B7%A5%E7%A8%8B%E5%B8%88-0EA5E9?style=for-the-badge)
-![Quant](https://img.shields.io/badge/%E9%87%8F%E5%8C%96-%E7%A0%94%E7%A9%B6%E5%91%98-1F7A4D?style=for-the-badge)
+![NLG](https://img.shields.io/badge/NLG-工程师-1E5AA8?style=for-the-badge)
+![LLM](https://img.shields.io/badge/LLM-工程师-5B3FA8?style=for-the-badge)
+![PM](https://img.shields.io/badge/PM-工程师-E67E22?style=for-the-badge)
+![Agent](https://img.shields.io/badge/Agent-开发工程师-0EA5E9?style=for-the-badge)
+![Quant](https://img.shields.io/badge/量化-研究员-1F7A4D?style=for-the-badge)
 
 
 ## 🛠️技术栈：
