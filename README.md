@@ -40,4 +40,5 @@
 
 ##  🔭当前研究方向：
 ![Agent Development](https://img.shields.io/badge/Agent%E5%BC%80%E5%8F%91-Agent%20Development-0EA5E9?style=flat-square)
+
 ![Quantitative Investment](https://img.shields.io/badge/量化投资-Quantitative%20Investment-4A90D9?style=flat-square)
