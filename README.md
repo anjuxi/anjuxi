@@ -3,6 +3,7 @@
 
 [![CSDN](https://img.shields.io/badge/CSDN-谙弆悕博士-C3212D?style=flat-square)](https://blog.csdn.net/qq_67069922)
 [![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/anjuxi)
+[![Gitee](https://img.shields.io/badge/Gitee-谙弆悕-C71D23?style=flat-square&logo=gitee&logoColor=white)](https://gitee.com/anjuxi)
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/弆悕-谙-9b0106354?utm_source=share_via&utm_content=profile&utm_medium=member_android) 
 [![Email](https://img.shields.io/badge/-Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:anjuxi.ME@outlook.com)
 [![SIP](https://img.shields.io/badge/-SIP%E7%94%B5%E8%AF%9D-4A90D9?style=flat-square&logo=phone&logoColor=white)](sip:anjuxi@sip.linphone.org)
