@@ -2,6 +2,10 @@
 > 个人偏好读法：Ailen Andrey `/ˈaɪlən ˈændri/`;
 
 [![CSDN](https://img.shields.io/badge/CSDN-谙弆悕博士-C3212D?style=flat-square)](https://blog.csdn.net/qq_67069922)
+[![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/anjuxi)
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/弆悕-谙-9b0106354?utm_source=share_via&utm_content=profile&utm_medium=member_android) 
+[![Email](https://img.shields.io/badge/-Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:anjuxi.ME@outlook.com)
+[![SIP](https://img.shields.io/badge/-SIP%E7%94%B5%E8%AF%9D-4A90D9?style=flat-square&logo=phone&logoColor=white)](sip:anjuxi@sip.linphone.org)
 
 ![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=anjuxi&layout=compact&theme=default)
 
@@ -9,6 +13,8 @@
 ## 🎓头衔：
 ![NLG](https://img.shields.io/badge/NLG-%E5%B7%A5%E7%A8%8B%E5%B8%88-1E5AA8?style=for-the-badge)
 ![LLM](https://img.shields.io/badge/LLM-%E5%B7%A5%E7%A8%8B%E5%B8%88-5B3FA8?style=for-the-badge)
+![PM](https://img.shields.io/badge/PM-%E5%B7%A5%E7%A8%8B%E5%B8%88-E67E22?style=for-the-badge)
+![Agent](https://img.shields.io/badge/Agent-%E5%BC%80%E5%8F%91%E5%B7%A5%E7%A8%8B%E5%B8%88-0EA5E9?style=for-the-badge)
 ![Quant](https://img.shields.io/badge/%E9%87%8F%E5%8C%96-%E7%A0%94%E7%A9%B6%E5%91%98-1F7A4D?style=for-the-badge)
 
 
@@ -34,15 +40,3 @@
 
 ##  🔭当前研究方向：
 ![Quantitative Investment](https://img.shields.io/badge/量化投资-Quantitative%20Investment-4A90D9?style=flat-square)
-
-
-## 📬 联系方式：
- <!--邮箱-->
-[![Email](https://img.shields.io/badge/-Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:anjuxi.ME@outlook.com)  anjuxi.ME@outlook.com
- <!--SIP电话-->
-[![SIP](https://img.shields.io/badge/-SIP%E7%94%B5%E8%AF%9D-4A90D9?style=flat-square&logo=phone&logoColor=white)](sip:anjuxi@sip.linphone.org)  `sip:anjuxi@sip.linphone.org`
- <!--GitHub-->
-[![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/anjuxi)  https://github.com/anjuxi
- <!--领英-->
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/弆悕-谙-9b0106354?utm_source=share_via&utm_content=profile&utm_medium=member_android) 
-
